@@ -1,5 +1,12 @@
 package mate.academy
 
 fun getCentury(year: Int) : Int {
-    return 0
+    val CenturySize = 100
+    var Century = 0
+    if (!(year % CenturySize == 0)) {
+        Century = year / CenturySize + 1
+    } else {
+        Century = year / CenturySize
+    }
+    return Century
 }
